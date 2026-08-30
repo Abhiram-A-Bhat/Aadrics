@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aadrics — Extra Virgin Cold Pressed Coconut Oil | From God's Own Country</title>
+  <meta name="description" content="Aadrics Extra Virgin Cold Pressed Coconut Oil extracted using a 100% pure centrifugal process with zero heat. Skin, Hair, Cooking & Dressing in 750ml glass bottles.">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Lenis Smooth Inertial Scrolling -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <!-- Three.js r160 — mature glass transmission, attenuationColor, proper refraction -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+</head>
+<body>
+
+  <!-- Custom Contextual Velvet Cursor -->
+  <div id="custom-cursor" class="custom-cursor">
+    <span id="cursor-label" class="cursor-label"></span>
+  </div>
+
+  <!-- Ambient Golden Caustic Canvas Overlay -->
+  <canvas id="caustic-canvas" class="caustic-canvas"></canvas>
+
+  <!-- Top Announcement Bar -->
+  <div class="header-announcement">
+    <div class="announcement-ticker">
+      <span>🌴 100% CENTRIFUGALLY SEPARATED • ZERO HEAT INVOLVED</span>
+      <span>• FROM GOD'S OWN COUNTRY</span>
+      <span>• MAXIMUM NUTRIENTS EXTRACTED</span>
+      <span>• SKIN • HAIR • COOKING • DRESSING</span>
+      <span>• FREE SHIPPING ON ORDERS OVER ₹999</span>
+      <span>🌴 100% CENTRIFUGALLY SEPARATED • ZERO HEAT INVOLVED</span>
+    </div>
+  </div>
+
+  <!-- Photorealistic 3D Glass WebGL Canvas Overlay (Fixed on Right) -->
+  <div id="floating-bottle-wrapper" class="floating-bottle-wrapper" data-cursor="DRAG 360°">
+    <canvas id="bottle-webgl-canvas"></canvas>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="#" class="nav-brand" data-cursor="AADRICS">
+      <span class="brand-logo-text">Aadrics</span>
+      <span class="brand-sub">Extra Virgin</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#purity" class="nav-link" data-cursor="EXPLORE">Purity Process</a></li>
+      <li><a href="#uses" class="nav-link" data-cursor="DISCOVER">4-In-1 Uses</a></li>
+      <li><a href="#gallery" class="nav-link" data-cursor="VIEW">Editorial Gallery</a></li>
+      <li><a href="#pour-showcase" class="nav-link" data-cursor="POUR">Pour Demo</a></li>
+      <li><a href="#order" class="nav-link" data-cursor="SHOP">Shop 750ml</a></li>
+    </ul>
+    <a href="#order" class="btn-retro" data-cursor="ORDER">Order Pure Oil</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div id="hero-text" class="hero-text-content">
+        <div class="hero-tag">
+          <span class="sticker-badge">Kerala Origin</span>
+          <span>From God's Own Country</span>
+        </div>
+        <h1 class="hero-title">Aadrics</h1>
+        <p class="hero-subtitle">
+          Extra virgin cold pressed coconut oil, extracted through an ultra-pure centrifugal process. No heat. No chemicals. Just pure tropical vitality.
+        </p>
+
+        <div class="purity-pills">
+          <div class="pill-item" data-cursor="0% HEAT">
+            <span>✨</span> 0% Heat Involved
+          </div>
+          <div class="pill-item" data-cursor="CENTRIFUGAL">
+            <span>⚡</span> Centrifugally Separated
+          </div>
+          <div class="pill-item" data-cursor="RAW PURITY">
+            <span>🌿</span> Max Nutrients Retained
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#order" class="btn-retro" data-cursor="RESERVE">Shop 750 ml Bottle</a>
+          <a href="#purity" class="btn-retro btn-retro-secondary" data-cursor="LEARN MORE">Explore Process</a>
+        </div>
+      </div>
+
+      <!-- Hero 3D Bottle Showcase Container with Rotating Vintage Stamp -->
+      <div class="hero-visual-container">
+        <!-- SVG Rotating Provenance Seal -->
+        <div class="circular-stamp-container" data-cursor="CERTIFIED">
+          <svg class="circular-stamp" viewBox="0 0 200 200" width="130" height="130">
+            <path id="stamp-circle" fill="none" d="M 100, 100 m -70, 0 a 70,70 0 1,1 140,0 a 70,70 0 1,1 -140,0" />
+            <text font-family="'Space Grotesk', monospace" font-size="11.5" font-weight="700" fill="#791122" letter-spacing="3.2">
+              <textPath href="#stamp-circle" startOffset="0%">
+                • 100% CENTRIFUGAL RAW • ZERO HEAT EXTRACTED •
+              </textPath>
+            </text>
+          </svg>
+          <div class="stamp-center-icon">🌴</div>
+        </div>
+
+        <div id="hero-pedestal" class="hero-3d-pedestal">
+          <div class="pedestal-circle"></div>
+          <div class="pedestal-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Purity Process Comparison Section with Dynamic Specular Glare & Animated Metrics -->
+  <section id="purity" class="purity-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Unmatched Purity</span>
+        <h2 class="section-title">The Centrifugal Difference</h2>
+        <p class="section-lead">
+          Traditional cold-pressing still generates friction heat. Aadrics uses advanced cold centrifugal separation to isolate oil directly from fresh coconut milk without heat.
+        </p>
+      </div>
+
+      <div class="comparison-grid">
+        <div class="comparison-card highlight" data-cursor="AADRICS">
+          <div class="comparison-badge">Aadrics Method</div>
+          <h3 class="card-title">Centrifugal Raw</h3>
+          <div class="card-metric" data-counter="0" data-prefix="" data-suffix="° Heat">0° Heat</div>
+          <p>Fresh coconut milk is spun at high speed to naturally pull pure oil droplets without thermal stress.</p>
+          <ul class="feature-list">
+            <li><span class="icon-check">✓</span> 100% Lauric Acid Retained</li>
+            <li><span class="icon-check">✓</span> Crystal Clear & Ultra Light</li>
+            <li><span class="icon-check">✓</span> Pure Natural Coconut Aroma</li>
+            <li><span class="icon-check">✓</span> Safe for Skin, Hair & Raw Meals</li>
+          </ul>
+        </div>
+
+        <div class="comparison-card" data-cursor="TRADITIONAL">
+          <h3 class="card-title">Standard Cold-Press</h3>
+          <div class="card-metric" data-counter="45" data-prefix="~" data-suffix="° Friction">~45° Friction</div>
+          <p>Mechanical expellers crush dried copra, creating friction heat that alters natural enzymes.</p>
+          <ul class="feature-list">
+            <li><span class="icon-check">✗</span> Partial nutrient degradation</li>
+            <li><span class="icon-check">✓</span> Medium shelf stability</li>
+            <li><span class="icon-check">✗</span> Strong toasted scent</li>
+            <li><span class="icon-check">✓</span> Suitable for basic cooking</li>
+          </ul>
+        </div>
+
+        <div class="comparison-card" data-cursor="COMMERCIAL">
+          <h3 class="card-title">Commercial Refined</h3>
+          <div class="card-metric" data-counter="200" data-prefix="" data-suffix="°+ Refined">200°+ Refined</div>
+          <p>High-heat bleaching, deodorizing, and chemical solvent extraction remove raw goodness.</p>
+          <ul class="feature-list">
+            <li><span class="icon-check">✗</span> Destroyed Lauric Acid & Vitamin E</li>
+            <li><span class="icon-check">✗</span> Bleached and deodorized</li>
+            <li><span class="icon-check">✗</span> Heavy greasy texture</li>
+            <li><span class="icon-check">✗</span> Chemical solvent residue</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-In-1 Versatility Section with Morphing Sensory Badges -->
+  <section id="uses" class="uses-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Versatile Goodness</span>
+        <h2 class="section-title">One Bottle, 4 Essential Uses</h2>
+        <p class="section-lead">
+          Because our extraction process is so pure, Aadrics seamlessly transitions from your vanity table to your gourmet kitchen.
+        </p>
+      </div>
+
+      <div class="uses-tab-nav">
+        <button class="tab-btn active" data-use="skin" data-cursor="SKINCARE">✨ Skin Care</button>
+        <button class="tab-btn" data-use="hair" data-cursor="HAIRCARE">💆‍♀️ Hair Therapy</button>
+        <button class="tab-btn" data-use="cooking" data-cursor="GOURMET">🍳 Gourmet Cooking</button>
+        <button class="tab-btn" data-use="dressing" data-cursor="RAW TASTE">🥗 Raw Dressing</button>
+      </div>
+
+      <div class="uses-display-box" data-cursor="4-IN-1">
+        <div class="uses-image-frame">
+          <img id="uses-img" src="assets/coconut_beauty.jpg" alt="Aadrics Coconut Oil for Skin">
+          <div class="sensory-pill-badge" id="sensory-badge">Aroma: Fresh Coconut Milk</div>
+        </div>
+        <div class="uses-text-content">
+          <h3 id="uses-title" class="uses-content-h3">Deep Dermal Hydration & Glow</h3>
+          <p id="uses-desc" class="uses-content-p">
+            Centrifugally extracted raw coconut oil preserves natural Lauric Acid and Vitamin E. Applied topically, it penetrates deep skin layers, locking in moisture without clogging pores.
+          </p>
+          <ul id="uses-tips" class="uses-tips-list">
+            <li><span class="icon-check">✦</span> Daily facial moisturizer for a natural glass-skin glow</li>
+            <li><span class="icon-check">✦</span> Pure makeup remover & deep cleanser</li>
+            <li><span class="icon-check">✦</span> Soothing post-sun recovery lotion</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plantó-Inspired Funky Editorial Gallery Grid with Tactile Polaroid Physics -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Editorial & Aesthetic</span>
+        <h2 class="section-title">Visual Showcase</h2>
+        <p class="section-lead">
+          Inspired by funky graphic layouts, raw natural textures, and the vibrant heritage of Kerala.
+        </p>
+      </div>
+
+      <div class="planto-grid">
+        <div class="planto-card col-span-4 polaroid-card" data-cursor="VIEW">
+          <div class="tape-strip"></div>
+          <img class="polaroid-img" src="assets/fresh_coconuts.jpg" alt="Fresh Kerala Coconuts">
+          <div class="polaroid-caption">Harvested Fresh • God's Own Country</div>
+        </div>
+
+        <div class="planto-card col-span-4 quote-card" data-cursor="QUOTE">
+          <div class="quote-text">"Pure extra virgin oil shouldn't feel heavy—it should feel like liquid silk."</div>
+          <div class="quote-author">— Aadrics Master Pressers</div>
+        </div>
+
+        <div class="planto-card col-span-4 polaroid-card" style="transform: rotate(2deg);" data-cursor="VIEW">
+          <div class="tape-strip"></div>
+          <img class="polaroid-img" src="assets/coconut_pour.jpg" alt="Pure Oil Drizzle">
+          <div class="polaroid-caption">100% Centrifugal Separation</div>
+        </div>
+
+        <div class="planto-card col-span-8 glass-packaging-card" data-cursor="PURITY">
+          <h3 class="font-groovy" style="font-size: 2.2rem; margin-bottom: 0.5rem;">Why Glass Packaging?</h3>
+          <p style="font-size: 1rem; opacity: 0.9; line-height: 1.6;">
+            Plastic containers leach micro-compounds into reactive cold-pressed oils. Aadrics is exclusively bottled in 750ml UV-safe glass to preserve 100% purity from pressing date to the final drop.
+          </p>
+        </div>
+
+        <div class="planto-card col-span-4 polaroid-card" style="transform: rotate(-1deg);" data-cursor="VIEW">
+          <img class="polaroid-img" src="assets/coconut_beauty.jpg" alt="Skin & Hair Nourishment">
+          <div class="polaroid-caption">Skin • Hair • Vitality</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Pour Showcase Section -->
+  <section id="pour-showcase" class="pour-showcase-section">
+    <div class="container pour-flex-container">
+      <div class="pour-text-side">
+        <span class="section-tag">Unprocessed Goodness</span>
+        <h2 class="section-title">Poured to Perfection</h2>
+        <p class="section-lead">
+          Watch the photorealistic 3D Marasca glass bottle spin in real-time WebGL space and pour golden extra virgin coconut oil directly into a fresh half coconut.
+        </p>
+        <div style="margin-top: 1.8rem;">
+          <a href="#order" class="btn-retro" data-cursor="ORDER NOW">Order Fresh Batch</a>
+        </div>
+      </div>
+
+      <div id="coconut-target-box" class="half-coconut-target-box" data-cursor="PURE OIL">
+        <div id="liquid-pool" class="liquid-pool-overlay"></div>
+        <img src="assets/half_coconut.jpg" alt="Half Coconut Bowl Target">
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Order / Shop Section with Dynamic Price Odometer -->
+  <section id="order" class="order-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pure Selection</span>
+        <h2 class="section-title">Order Your 750 ml Bottle</h2>
+        <p class="section-lead">
+          Directly shipped from our Kerala pressing facility in protective eco-friendly packaging.
+        </p>
+      </div>
+
+      <div class="order-box">
+        <div class="order-info">
+          <div class="sticker-badge rotate-right" style="margin-bottom: 1rem;">Direct From Kerala</div>
+          <h3 class="font-groovy" style="font-size: 2.8rem; line-height: 1.1; margin-bottom: 1rem;">Aadrics Extra Virgin Coconut Oil</h3>
+          <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
+            750 ml Pure Glass Bottle • Centrifugally Separated • Zero Heat • Cold Pressed.
+          </p>
+
+          <div class="package-options">
+            <div class="package-card selected" data-price="799" data-cursor="1 BOTTLE">
+              <div class="package-name">Single Bottle (750 ml)</div>
+              <div class="package-price">₹799</div>
+            </div>
+            <div class="package-card" data-price="1499" data-cursor="SAVE 10%">
+              <div class="package-name">Twin Pack (2 x 750 ml) <span class="discount-badge">SAVE 10%</span></div>
+              <div class="package-price">₹1,499</div>
+            </div>
+            <div class="package-card" data-price="2149" data-cursor="BEST VALUE">
+              <div class="package-name">Family Pack (3 x 750 ml) <span class="discount-badge">BEST VALUE</span></div>
+              <div class="package-price">₹2,149</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-calculator">
+          <div class="calculator-card">
+            <div class="calculator-label">Select Quantity</div>
+            
+            <div class="quantity-control">
+              <button id="qty-minus" class="qty-btn" data-cursor="MINUS">-</button>
+              <span id="qty-val" class="qty-val">1</span>
+              <button id="qty-plus" class="qty-btn" data-cursor="PLUS">+</button>
+            </div>
+
+            <div class="total-row">
+              <span class="total-label">Total Amount:</span>
+              <span id="order-total" class="total-val" data-counter="799" data-prefix="₹">₹799</span>
+            </div>
+
+            <button id="checkout-btn" class="btn-retro btn-checkout" data-cursor="CHECKOUT">
+              Proceed to Reserve Bottle
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Checkout Drawer / Modal -->
+  <div id="order-modal" class="modal-overlay">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" data-cursor="CLOSE">&times;</button>
+      <div class="sticker-badge" style="margin-bottom: 1rem;">Reservation Confirmed</div>
+      <h3 class="font-groovy" style="font-size: 2.2rem; margin-bottom: 1rem;">Order Reserved!</h3>
+      <p id="modal-summary" style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 1.5rem;">
+        Your order for Aadrics Extra Virgin Coconut Oil has been initiated.
+      </p>
+      <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 1.5rem;">
+        Our sales team will contact you directly to complete delivery details and instant shipping.
+      </p>
+      <button onclick="document.getElementById('order-modal').classList.remove('active')" class="btn-retro" data-cursor="DONE">Done</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand" data-cursor="AADRICS">Aadrics</div>
+        <p class="footer-desc">
+          Extra virgin cold pressed coconut oil centrifugally separated with 0% heat. From god's own country.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-h4">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#purity" data-cursor="EXPLORE">Purity Process</a></li>
+          <li><a href="#uses" data-cursor="DISCOVER">4-In-1 Uses</a></li>
+          <li><a href="#gallery" data-cursor="VIEW">Editorial Showcase</a></li>
+          <li><a href="#pour-showcase" data-cursor="POUR">Pour Demo</a></li>
+          <li><a href="#order" data-cursor="SHOP">Shop 750 ml</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-h4">Applications</h4>
+        <ul class="footer-links">
+          <li><a href="#uses" data-cursor="SKIN">Skin Hydration</a></li>
+          <li><a href="#uses" data-cursor="HAIR">Hair Therapy</a></li>
+          <li><a href="#uses" data-cursor="COOKING">Gourmet Cooking</a></li>
+          <li><a href="#uses" data-cursor="DRESSING">Salad Dressing</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-h4">Stay Connected</h4>
+        <p style="font-size: 0.85rem; opacity: 0.9; margin-bottom: 0.6rem;">Subscribe for organic recipes and beauty tips.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" required placeholder="Enter your email" class="newsletter-input">
+          <button type="submit" class="btn-retro" style="padding: 0.6rem 1rem;" data-cursor="JOIN">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Aadrics Pure Products • Created for startup partner • All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
